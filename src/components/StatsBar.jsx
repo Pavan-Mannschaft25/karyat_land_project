@@ -12,7 +12,7 @@ const StatsBar = () => {
   ];
 
   return (
-    <section className="bg-primary py-4 md:py-6 relative overflow-hidden">
+    <section className="bg-primary py-4 md:py-4 relative overflow-hidden">
       {/* Decorative blobs */}
       <div className="absolute inset-0 opacity-10">
         <div className="absolute top-0 left-1/4 w-64 h-64 bg-white rounded-full blur-3xl"></div>
