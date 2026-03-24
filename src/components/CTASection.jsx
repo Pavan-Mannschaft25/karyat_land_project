@@ -10,20 +10,22 @@ const CTASection = () => {
 
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative">
         <div className="reveal">
-          <h2 className="font-display text-4xl md:text-5xl font-bold text-white mb-6">
-            Recruitment Reimagined
+          <h2 className="font-display text-lg text-white mb-6">
+            THE KARYAT MANIFESTO
           </h2>
-          <p className="text-white/80 text-lg mb-8 max-w-2xl mx-auto">
-            Where AI, Data & Human Expertise Converge
+          <p className="text-white/80 text-2xl md:text-4xl mb-8 max-w-7xl mx-auto">
+            ”Work without the right talent is just effort. Talent without the
+            right work is just potential. Karyat is where effort meets potential
+            - and magic happens.”
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <button className="btn-primary bg-white text-primary px-8 py-4 rounded-xl font-semibold text-lg hover:bg-white/90">
+            <button className="btn-primary bg-white text-primary px-8 py-2 rounded-xl font-semibold text-lg hover:bg-white/90">
               Hire Talent
             </button>
-            <button className="btn-primary bg-transparent border-2 border-white text-white px-8 py-4 rounded-xl font-semibold text-lg hover:bg-white/10">
+            <button className="btn-primary bg-white border-2 border-white text-primary px-8 py-2 rounded-xl font-semibold text-lg hover:bg-white/10">
               Join Recruiter Network
             </button>
-            <button className="btn-primary bg-transparent border-2 border-white text-white px-8 py-4 rounded-xl font-semibold text-lg hover:bg-white/10">
+            <button className="btn-primary bg-white border-2 border-white text-primary px-8 py-2 rounded-xl font-semibold text-lg hover:bg-white/10">
               Find Jobs
             </button>
           </div>

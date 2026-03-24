@@ -5,14 +5,15 @@ import { FaBriefcase, FaRupeeSign } from "react-icons/fa";
 import profileImg from "../assets/images/candidate-icon.png";
 import candidateImg from "../assets/images/candidate-photo.png";
 import dashboardImg from "../assets/images/platform-dashboard.png";
+import StatsBar from "../components/StatsBar";
 
 const CandidateCard = () => (
-  <div className="relative w-full max-w-md">
+  <div className="relative w-full h-110 max-w-sm">
     {/* MAIN PERSON IMAGE */}
     <img src={candidateImg} alt="candidate" className="w-full object-contain" />
 
     {/* INFO CARD */}
-    <div className="absolute top-60 right-0 bg-white shadow-xl rounded-2xl p-4 w-72">
+    <div className="absolute bottom-20 right-0 bg-white shadow-xl rounded-2xl p-4 w-72">
       <div className="flex items-center gap-3 mb-2">
         <img
           src={profileImg}
@@ -28,7 +29,7 @@ const CandidateCard = () => (
     </div>
 
     {/* STAR RATING */}
-    <div className="absolute bottom-5 left-5 bg-white px-4 py-2 rounded-xl shadow-md flex gap-1">
+    <div className="absolute bottom-2 left-5 bg-white px-4 py-2 rounded-xl shadow-md flex gap-1">
       {Array(5)
         .fill()
         .map((_, i) => (
@@ -109,9 +110,9 @@ const JobListCard = () => {
   ];
 
   return (
-    <div className="w-full max-w-lg bg-primary rounded-3xl shadow-2xl p-5 relative">
+    <div className="w-full max-w-lg h-110 bg-primary rounded-3xl shadow-2xl p-5 relative">
       {/* Scrollable Container */}
-      <div className="h-[460px] overflow-y-auto space-y-4 pr-2 custom-scrollbar">
+      <div className="h-105 overflow-y-auto space-y-4 pr-2 custom-scrollbar">
         {jobs.map((job) => (
           <div
             key={job.id}
@@ -221,7 +222,7 @@ const HeroSlider = () => {
   };
 
   return (
-    <section className="pt-10 md:pt-10 bg-lightBg min-h-screen relative overflow-hidden">
+    <section className=" bg-lightBg min-h-screen relative overflow-hidden">
       <div
         className="absolute inset-0 pattern-dots opacity-[0.03]"
         style={{
@@ -248,7 +249,7 @@ const HeroSlider = () => {
                     {slide.badge}
                   </span>
                   <h1
-                    className="animate-fade-up font-display text-4xl sm:text-5xl lg:text-6xl font-bold text-textDark leading-tight mb-6"
+                    className="animate-fade-up font-display text-4xl sm:text-2xl lg:text-4xl font-bold text-textDark leading-tight"
                     style={{ animationDelay: "0.2s" }}
                   >
                     {slide.title}
@@ -290,6 +291,7 @@ const HeroSlider = () => {
           ))}
         </div>
       </div>
+      <StatsBar />
     </section>
   );
 };

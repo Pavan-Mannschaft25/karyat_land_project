@@ -35,7 +35,7 @@ const Home = () => {
     <div className="bg-lightBg">
       <Header />
       <HeroSlider />
-      <StatsBar />
+      {/* <StatsBar /> */}
       <FeatureSection />
       <HowItWorks />
       <WorkflowSection />
